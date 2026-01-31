@@ -1,9 +1,12 @@
 import { Button } from "@/components/ui/button";
 import { Sprout, Menu, X } from "lucide-react";
 import { useState } from "react";
+import { Link } from "react-router-dom";
+import { useAuth } from "@/contexts/AuthContext";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const { user, role, signOut } = useAuth();
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-card/95 backdrop-blur-sm border-b border-border">
@@ -38,8 +41,23 @@ const Header = () => {
 
           {/* CTA Buttons */}
           <div className="hidden md:flex items-center gap-3">
-            <Button variant="ghost">Iniciar Sesión</Button>
-            <Button>Registrarse</Button>
+            {user ? (
+              <>
+                <Link to={role === "admin" ? "/admin" : "/dashboard"}>
+                  <Button variant="ghost">Mi Panel</Button>
+                </Link>
+                <Button variant="outline" onClick={() => signOut()}>Cerrar Sesión</Button>
+              </>
+            ) : (
+              <>
+                <Link to="/login">
+                  <Button variant="ghost">Iniciar Sesión</Button>
+                </Link>
+                <Link to="/register">
+                  <Button>Registrarse</Button>
+                </Link>
+              </>
+            )}
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -72,8 +90,23 @@ const Header = () => {
                 Contacto
               </a>
               <div className="flex flex-col gap-2 pt-4 border-t border-border">
-                <Button variant="ghost" className="w-full">Iniciar Sesión</Button>
-                <Button className="w-full">Registrarse</Button>
+                {user ? (
+                  <>
+                    <Link to={role === "admin" ? "/admin" : "/dashboard"}>
+                      <Button variant="ghost" className="w-full">Mi Panel</Button>
+                    </Link>
+                    <Button variant="outline" className="w-full" onClick={() => signOut()}>Cerrar Sesión</Button>
+                  </>
+                ) : (
+                  <>
+                    <Link to="/login">
+                      <Button variant="ghost" className="w-full">Iniciar Sesión</Button>
+                    </Link>
+                    <Link to="/register">
+                      <Button className="w-full">Registrarse</Button>
+                    </Link>
+                  </>
+                )}
               </div>
             </nav>
           </div>
