@@ -78,7 +78,7 @@ const Login = () => {
             </div>
           </div>
           <CardTitle className="font-heading text-2xl">Iniciar Sesión</CardTitle>
-          <CardDescription>Ingresa a tu cuenta de ConecAgro</CardDescription>
+          <CardDescription>Ingresa a tu cuenta de ConectAgro</CardDescription>
         </CardHeader>
 
         <CardContent>

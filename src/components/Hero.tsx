@@ -33,7 +33,7 @@ const Hero = () => {
 
           {/* Description */}
           <p className="text-lg md:text-xl text-primary-foreground/80 mb-8 max-w-xl animate-slide-up" style={{ animationDelay: "0.1s" }}>
-            ConecAgro conecta campesinos, transportadores y compradores en una sola plataforma. 
+            ConectAgro conecta campesinos, transportadores y compradores en una sola plataforma. 
             Productos frescos, precios justos, entregas confiables.
           </p>
 

@@ -41,7 +41,7 @@ const HowItWorks = () => {
             Una plataforma, tres soluciones
           </h2>
           <p className="text-muted-foreground text-lg">
-            ConecAgro conecta a todos los actores del comercio agrícola colombiano en un solo lugar.
+            ConectAgro conecta a todos los actores del comercio agrícola colombiano en un solo lugar.
           </p>
         </div>
 

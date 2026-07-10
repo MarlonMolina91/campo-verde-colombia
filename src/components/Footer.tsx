@@ -14,7 +14,7 @@ const Footer = () => {
               <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
                 <Sprout className="w-6 h-6 text-primary-foreground" />
               </div>
-              <span className="font-heading font-bold text-xl">ConecAgro</span>
+              <span className="font-heading font-bold text-xl">ConectAgro</span>
             </div>
             <p className="text-primary-foreground/70 mb-6">
               Conectando el campo colombiano con el mundo. Comercio justo, productos frescos.
@@ -60,7 +60,7 @@ const Footer = () => {
             <ul className="space-y-4">
               <li className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-primary" />
-                <span className="text-primary-foreground/70">hola@conecagro.com.co</span>
+                <span className="text-primary-foreground/70">hola@conectagro.com.co</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-primary" />
@@ -77,7 +77,7 @@ const Footer = () => {
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-primary-foreground/10 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-primary-foreground/50 text-sm">
-            © 2025 ConecAgro. Todos los derechos reservados.
+            © 2025 ConectAgro. Todos los derechos reservados.
           </p>
           <p className="text-primary-foreground/50 text-sm flex items-center gap-2">
             Hecho con ❤️ en Colombia 🇨🇴

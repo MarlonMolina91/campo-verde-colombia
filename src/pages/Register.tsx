@@ -166,7 +166,7 @@ const Register = () => {
               <Sprout className="w-7 h-7 text-primary-foreground" />
             </div>
           </div>
-          <CardTitle className="font-heading text-2xl">Registro en ConecAgro</CardTitle>
+          <CardTitle className="font-heading text-2xl">Registro en ConectAgro</CardTitle>
           <CardDescription>
             {step === 1 && "Selecciona tu tipo de usuario"}
             {step === 2 && "Crea tu cuenta"}

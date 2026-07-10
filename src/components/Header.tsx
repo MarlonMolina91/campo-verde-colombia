@@ -20,7 +20,7 @@ const Header = () => {
             <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
               <Sprout className="w-6 h-6 text-primary-foreground" />
             </div>
-            <span className="font-heading font-bold text-xl text-foreground">ConecAgro</span>
+            <span className="font-heading font-bold text-xl text-foreground">ConectAgro</span>
           </div>
 
           {/* Desktop Navigation */}
