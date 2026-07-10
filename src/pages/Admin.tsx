@@ -170,7 +170,7 @@ const Admin = () => {
             <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
               <Sprout className="w-6 h-6 text-primary-foreground" />
             </div>
-            <span className="font-heading font-bold text-xl">ConecAgro Admin</span>
+            <span className="font-heading font-bold text-xl">ConectAgro Admin</span>
           </div>
           <div className="flex items-center gap-4">
             <Link to="/">
