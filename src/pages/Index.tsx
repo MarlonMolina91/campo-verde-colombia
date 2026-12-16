@@ -1,5 +1,6 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import MilkPricesBanner from "@/components/MilkPricesBanner";
 import HowItWorks from "@/components/HowItWorks";
 import FeaturedProducts from "@/components/FeaturedProducts";
 import CTA from "@/components/CTA";
@@ -10,6 +11,7 @@ const Index = () => {
     <div className="min-h-screen">
       <Header />
       <Hero />
+      <MilkPricesBanner />
       <HowItWorks />
       <FeaturedProducts />
       <CTA />
