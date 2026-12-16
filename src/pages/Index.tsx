@@ -1,6 +1,7 @@
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import MilkPricesBanner from "@/components/MilkPricesBanner";
+import DaneMilkHistoryBanner from "@/components/DaneMilkHistoryBanner";
 import HowItWorks from "@/components/HowItWorks";
 import FeaturedProducts from "@/components/FeaturedProducts";
 import CTA from "@/components/CTA";
@@ -12,6 +13,7 @@ const Index = () => {
       <Header />
       <Hero />
       <MilkPricesBanner />
+      <DaneMilkHistoryBanner />
       <HowItWorks />
       <FeaturedProducts />
       <CTA />
